@@ -1,0 +1,17 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d1218"><title>ScanLink — Configuração</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><style>
+:root{--bg:#0d1218;--panel:#151d27;--line:#263445;--text:#edf4f5;--muted:#8fa3b3;--accent:#72e5b0;--on-accent:#0b2619;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:520px;min-height:100dvh;padding:max(28px,env(safe-area-inset-top)) 20px max(28px,env(safe-area-inset-bottom));background:radial-gradient(120% 60% at 50% -10%,#16303a 0%,var(--bg) 60%) no-repeat,var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1{display:flex;align-items:center;gap:12px;margin:0 0 6px;font-size:24px;letter-spacing:-.02em}
+h1 img{border-radius:12px}
+h2{margin:0 0 20px;font-size:15px;font-weight:500;color:var(--muted)}
+p{margin:0 0 14px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px;margin:0 0 16px}
+.card p:last-child{margin-bottom:0}
+a{display:block;background:var(--accent);color:var(--on-accent);padding:15px;border-radius:12px;text-align:center;font-weight:700;text-decoration:none;margin:16px 0;transition:transform .08s,filter .15s}
+a:hover{filter:brightness(1.06)}
+a:active{transform:scale(.98)}
+a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#scanner{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+</style></head><body>
+<h1><img src="/favicon.svg" alt="" width="42" height="42">ScanLink</h1><h2>Configuração inicial</h2><div class="card"><p>Confirma que estás ligado ao computador correcto numa rede de confiança. A instalação de uma autoridade certificadora permite confiar nos certificados emitidos por esse computador.</p><a href="/ca.crt">Descarregar certificado público</a><p>Android: nas definições de segurança, procura instalar certificado de CA. iOS: instala o perfil descarregado e activa a confiança total nas definições de confiança de certificados. Os menus variam conforme a versão.</p></div><a id="scanner">Abrir scanner</a><script>document.getElementById('scanner').href='https://'+location.hostname+':8443/'</script></body></html>

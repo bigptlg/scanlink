@@ -1,0 +1,17 @@
+/target
+/logs
+/cert.pem
+/key.pem
+/build.log
+
+config.json
+
+certificates/
+*.exe
+
+/target/
+*.exe
+*.log
+*.pem
+*.key
+.env
